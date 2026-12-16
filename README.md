@@ -1,0 +1,31 @@
+# heo33he.github.io — 삼삼한 블로그 허브
+
+허장행(닉네임 삼삼)이 운영하는 블로그 5곳을 주제별로 정리한 공개 허브입니다.
+GitHub Pages로 서비스되며, 주소는 https://heo33he.github.io/ 입니다.
+
+## 블로그 5곳
+
+| 블로그 | 주제 | 주소 |
+|---|---|---|
+| 삼삼한 채찍의 삼삼한 일생 | 일상 · 연애심리 | https://heo33he.tistory.com/ |
+| 정보 홍보 모음집 | 정보 · 생활 | https://lifeoninformation.tistory.com/ |
+| Stock info.. | 주식 · 재테크 | https://divistock.tistory.com/ |
+| 삼삼한 채찍의 용돈벌기 기능사 | 용돈 · 부업 | https://33han.blogspot.com/ |
+| 삼삼한 경제 저장소 | 경제 · 리뷰 | https://blog.naver.com/her33he |
+
+## 파일 구성
+
+- `index.html` — 허브 홈 (요약, 블로그 5곳, 주제별 링크, FAQ, JSON-LD)
+- `about/index.html` — 운영자 소개 (E-E-A-T, ProfilePage)
+- `robots.txt` — 검색엔진·AI 크롤러 허용, 사이트맵 위치
+- `sitemap.xml` — 페이지 목록
+- `llms.txt` — AI 어시스턴트용 사이트 요약
+- `SEO-GEO-GUIDE.md` — 글 작성·SEO/GEO/CTR 체크리스트
+- `assets/og.png` — 공유 미리보기 이미지
+- `.nojekyll` — Jekyll 처리 비활성화 (정적 파일 그대로 서비스)
+
+## 수정 방법
+
+1. 파일을 고친다 (블로그를 추가하면 `index.html`의 표·카드·`ItemList`, `llms.txt`, `sitemap.xml`을 함께).
+2. `dateModified` 와 푸터의 "최종 업데이트" 날짜를 바꾼다.
+3. `git commit && git push` — GitHub Pages가 1분 안에 반영한다.

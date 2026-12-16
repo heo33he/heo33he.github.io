@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>삼삼한 블로그 허브 | 삼삼(허장행)이 운영하는 블로그 5곳 안내</title>
+<meta name="description" content="삼삼(허장행)이 운영하는 블로그 5곳을 주제별로 정리한 공식 허브입니다. 일상·연애심리, 생활정보, 주식·재테크, 용돈벌기, 경제 이야기 블로그의 주소와 다루는 내용을 한눈에 확인하세요.">
+<link rel="canonical" href="https://heo33he.github.io/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="허장행 (삼삼)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="삼삼한 블로그 허브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="삼삼한 블로그 허브 | 삼삼(허장행)이 운영하는 블로그 5곳 안내">
+<meta property="og:description" content="일상·연애심리, 생활정보, 주식·재테크, 용돈벌기, 경제 이야기 — 삼삼이 운영하는 블로그 5곳의 주제와 주소를 한 페이지에 정리했습니다.">
+<meta property="og:url" content="https://heo33he.github.io/">
+<meta property="og:image" content="https://heo33he.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="삼삼한 블로그 허브 — 삼삼(허장행)이 운영하는 블로그 5곳 안내">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="삼삼한 블로그 허브 | 삼삼(허장행) 블로그 5곳">
+<meta name="twitter:description" content="일상·연애심리, 생활정보, 주식·재테크, 용돈벌기, 경제 이야기 블로그 5곳의 주제와 주소.">
+<meta name="twitter:image" content="https://heo33he.github.io/assets/og.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231f6feb'/%3E%3Ctext x='50' y='68' font-size='52' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3E3%3C/text%3E%3C/svg%3E">
+
+<style>
+:root{
+  --bg:#ffffff; --fg:#14161a; --muted:#5a636f; --line:#e4e8ee; --line2:#eef1f5;
+  --card:#f7f9fc; --brand:#1f5fd0; --brand-soft:#eaf1ff; --chip:#f0f3f8;
+  --shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e1116; --fg:#e9ecf1; --muted:#9aa4b2; --line:#242a33; --line2:#1b2027;
+    --card:#151a21; --brand:#7aabff; --brand-soft:#16233a; --chip:#1c222b;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+  font-size:17px; line-height:1.75; letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased; word-break:keep-all; overflow-wrap:break-word;
+}
+.wrap{max-width:980px; margin:0 auto; padding:0 20px}
+a{color:var(--brand); text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--brand); outline-offset:2px; border-radius:6px}
+.skip{position:absolute; left:-9999px}
+.skip:focus{left:16px; top:12px; z-index:99; background:var(--bg); padding:10px 14px; border:1px solid var(--line); border-radius:8px}
+
+header.site{border-bottom:1px solid var(--line); background:var(--bg); position:sticky; top:0; z-index:10; backdrop-filter:saturate(1.4) blur(6px)}
+header.site .wrap{display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:60px; padding-top:8px; padding-bottom:8px}
+.brand{display:flex; align-items:center; gap:10px; font-weight:700; text-decoration:none; color:var(--fg); font-size:16px}
+.brand .mark{width:26px; height:26px; border-radius:7px; background:var(--brand); color:#fff; display:grid; place-items:center; font-size:15px; font-weight:800; letter-spacing:0}
+header.site nav{display:flex; gap:18px; font-size:14.5px}
+header.site nav a{color:var(--muted); text-decoration:none; white-space:nowrap}
+header.site nav a:hover{color:var(--fg)}
+@media (max-width:640px){ header.site nav{display:none} }
+
+main{padding:44px 0 8px}
+h1{font-size:clamp(28px,4.6vw,40px); line-height:1.3; margin:0 0 14px; letter-spacing:-.03em; font-weight:800}
+.lede{font-size:clamp(16px,2.1vw,19px); color:var(--muted); margin:0 0 26px; max-width:44em}
+h2{font-size:clamp(21px,3vw,26px); line-height:1.4; margin:0 0 6px; letter-spacing:-.02em; font-weight:750}
+h3{font-size:17.5px; line-height:1.5; margin:0 0 6px; font-weight:700; letter-spacing:-.015em}
+section{padding:34px 0; border-top:1px solid var(--line2); scroll-margin-top:80px}
+section:first-of-type{border-top:0; padding-top:6px}
+.sec-head{margin-bottom:20px}
+.sec-head p{margin:4px 0 0; color:var(--muted); font-size:15.5px}
+
+.answer{
+  border:1px solid var(--line); border-left:4px solid var(--brand);
+  background:var(--card); border-radius:12px; padding:22px 24px; box-shadow:var(--shadow);
+}
+.answer p{margin:0 0 14px}
+.answer p:last-child{margin-bottom:0}
+.answer strong{font-weight:700}
+.kicker{display:inline-block; font-size:12.5px; font-weight:700; letter-spacing:.02em; color:var(--brand); background:var(--brand-soft); border-radius:999px; padding:3px 11px; margin-bottom:12px}
+
+.tablewrap{overflow-x:auto; margin:22px 0 0; border:1px solid var(--line); border-radius:12px}
+table{border-collapse:collapse; width:100%; font-size:15.5px; min-width:560px}
+caption{text-align:left; padding:12px 16px; font-size:14px; color:var(--muted); border-bottom:1px solid var(--line)}
+th,td{padding:12px 16px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line2)}
+thead th{background:var(--card); font-size:14px; color:var(--muted); font-weight:700; white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td a{font-weight:600}
+
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(292px,1fr)); gap:18px}
+.card{
+  border:1px solid var(--line); border-radius:14px; padding:22px; background:var(--bg);
+  box-shadow:var(--shadow); display:flex; flex-direction:column;
+}
+.card .plat{font-size:12.5px; font-weight:700; color:var(--muted); letter-spacing:.01em; margin-bottom:8px}
+.card .host{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:13.5px; color:var(--muted); margin:2px 0 10px; letter-spacing:0}
+.card p{margin:0 0 14px; font-size:15.5px; line-height:1.7}
+.topics{list-style:none; display:flex; flex-wrap:wrap; gap:6px; padding:0; margin:0 0 18px}
+.topics li{font-size:12.8px; color:var(--muted); background:var(--chip); border-radius:999px; padding:3px 10px}
+.card .go{margin-top:auto; font-weight:700; font-size:15px; text-decoration:none}
+.card .go::after{content:" →"}
+.card .count{font-size:13px; color:var(--muted); margin:0 0 10px}
+
+ul.plain{padding-left:1.15em; margin:0}
+ul.plain li{margin:6px 0}
+
+.faq{display:grid; gap:0}
+.faq article{padding:20px 0; border-top:1px solid var(--line2)}
+.faq article:first-child{border-top:0; padding-top:0}
+.faq article p{margin:0; color:var(--fg)}
+.faq h3{color:var(--fg)}
+.faq h3::before{content:"Q. "; color:var(--brand); font-weight:800}
+
+.operator{display:grid; grid-template-columns:minmax(0,1fr) 260px; gap:26px; align-items:start}
+@media (max-width:760px){ .operator{grid-template-columns:1fr} }
+.note{font-size:14.5px; color:var(--muted); background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px}
+.note p{margin:0 0 10px}
+.note p:last-child{margin:0}
+
+footer{border-top:1px solid var(--line); margin-top:26px; padding:30px 0 44px; color:var(--muted); font-size:14.5px}
+footer .links{display:flex; flex-wrap:wrap; gap:8px 18px; margin:0 0 14px; padding:0; list-style:none}
+footer a{color:var(--muted)}
+footer p{margin:6px 0}
+@media print{ header.site,footer .links{display:none} body{font-size:12pt} }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true">3</span>삼삼한 블로그 허브</a>
+    <nav aria-label="주요 메뉴">
+      <a href="#blogs">블로그 5곳</a>
+      <a href="#topics">주제별 찾기</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="/about/">운영자</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <h1>삼삼한 블로그 허브</h1>
+  <p class="lede">허장행(닉네임 삼삼)이 운영하는 블로그 5곳을 주제·주소·읽는 순서까지 한 페이지에 정리했습니다. 티스토리 3곳, 구글 블로거 1곳, 네이버 블로그 1곳입니다.</p>
+
+  <section id="summary" aria-labelledby="summary-h">
+    <div class="sec-head">
+      <h2 id="summary-h">한눈에 보기</h2>
+    </div>
+
+    <div class="answer">
+      <span class="kicker">30초 요약</span>
+      <p><strong>삼삼한 블로그 허브는 허장행(닉네임 삼삼)이 직접 운영하는 블로그 5곳을 주제별로 정리한 공식 안내 페이지입니다.</strong> 블로그는 티스토리 3곳 — 일상·연애심리 <em>heo33he</em>, 생활정보 <em>lifeoninformation</em>, 주식·재테크 <em>divistock</em> — 과 구글 블로거 1곳(용돈벌기·부업 <em>33han</em>), 네이버 블로그 1곳(경제·리뷰 <em>her33he</em>)으로 나뉩니다.</p>
+      <p>읽고 싶은 주제가 분명하다면 아래 표의 '주제' 열을 보고 해당 블로그로 바로 가면 됩니다. 연애 상담과 커플 심리는 heo33he, 제도·혜택 같은 생활정보는 lifeoninformation, 배당·주식은 divistock, 퀴즈 정답과 앱테크는 33han, 경제 이야기와 앱테크 기록은 her33he에 모여 있습니다. 각 블로그의 대표 카테고리로 바로 가는 링크는 <a href="#topics">주제별로 바로가기</a>에 모았습니다.</p>
+    </div>
+
+    <div class="tablewrap">
+      <table>
+        <caption>블로그 5곳 요약 (2026년 12월 16일 기준)</caption>
+        <thead>
+          <tr><th scope="col">블로그</th><th scope="col">주제</th><th scope="col">플랫폼</th><th scope="col">주소</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">삼삼한 채찍의 삼삼한 일생</th><td>일상 · 연애심리</td><td>티스토리</td><td><a href="https://heo33he.tistory.com/" rel="noopener">heo33he.tistory.com</a></td></tr>
+          <tr><th scope="row">정보 홍보 모음집</th><td>정보 · 생활</td><td>티스토리</td><td><a href="https://lifeoninformation.tistory.com/" rel="noopener">lifeoninformation.tistory.com</a></td></tr>
+          <tr><th scope="row">Stock info..</th><td>주식 · 재테크</td><td>티스토리</td><td><a href="https://divistock.tistory.com/" rel="noopener">divistock.tistory.com</a></td></tr>
+          <tr><th scope="row">삼삼한 채찍의 용돈벌기 기능사</th><td>용돈 · 부업</td><td>구글 블로거</td><td><a href="https://33han.blogspot.com/" rel="noopener">33han.blogspot.com</a></td></tr>
+          <tr><th scope="row">삼삼한 경제 저장소</th><td>경제 · 리뷰</td><td>네이버 블로그</td><td><a href="https://blog.naver.com/her33he" rel="noopener">blog.naver.com/her33he</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="blogs" aria-labelledby="blogs-h">
+    <div class="sec-head">
+      <h2 id="blogs-h">블로그 5곳</h2>
+      <p>각 블로그가 다루는 주제와 최근 글의 성격을 정리했습니다. 블로그 이름을 누르면 새 창에서 열립니다.</p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="plat">티스토리 · 일상과 연애심리</div>
+        <h3><a href="https://heo33he.tistory.com/" rel="noopener">삼삼한 채찍의 삼삼한 일생</a></h3>
+        <div class="host">heo33he.tistory.com</div>
+        <p>연애 상담과 커플 심리 이야기가 중심입니다. 상대의 말투, 데이트 비용, 이별 후 행동처럼 실제로 자주 올라오는 고민을 사례와 함께 풀고, 마지막에 어떻게 말하고 행동하면 좋은지 정리합니다. 여기에 건축, 살면서 궁금했던 것들, 취미, 국내외 주식 이야기가 카테고리별로 함께 쌓여 있습니다.</p>
+        <p class="count">글 약 4,000편</p>
+        <ul class="topics">
+          <li>연애상담</li><li>건축</li><li>살다가 궁금하다</li><li>취미</li><li>국내주식 · 해외주식</li>
+        </ul>
+        <a class="go" href="https://heo33he.tistory.com/" rel="noopener">블로그 열기</a>
+      </article>
+
+      <article class="card">
+        <div class="plat">티스토리 · 생활정보</div>
+        <h3><a href="https://lifeoninformation.tistory.com/" rel="noopener">정보 홍보 모음집</a></h3>
+        <div class="host">lifeoninformation.tistory.com</div>
+        <p>생활에 필요한 정보를 모아 정리하는 공간입니다. 제도, 신청 방법, 혜택처럼 확인이 필요한 내용을 '정보공개'와 '지식창고'로 나눠 올리고, 주식 관련 글은 '주식창고'에 따로 모읍니다. 검색으로 답을 찾을 때 바로 쓸 수 있게 결론을 앞에 두는 구성을 지향합니다.</p>
+        <p class="count">글 약 800편</p>
+        <ul class="topics">
+          <li>정보공개</li><li>지식창고</li><li>주식창고</li>
+        </ul>
+        <a class="go" href="https://lifeoninformation.tistory.com/" rel="noopener">블로그 열기</a>
+      </article>
+
+      <article class="card">
+        <div class="plat">티스토리 · 주식과 재테크</div>
+        <h3><a href="https://divistock.tistory.com/" rel="noopener">Stock info..</a></h3>
+        <div class="host">divistock.tistory.com</div>
+        <p>배당을 중심으로 주식 정보를 정리하는 블로그입니다. '한국주식'과 '미국주식' 카테고리에 종목과 배당 관련 기록을 올리고, 일상정보와 연애상담 글도 함께 있습니다. 투자 판단은 독자의 몫으로 두고, 확인한 수치와 일정을 정리해 두는 쪽을 택합니다.</p>
+        <p class="count">글 약 400편</p>
+        <ul class="topics">
+          <li>한국주식</li><li>미국주식</li><li>배당</li><li>일상정보</li><li>연애상담</li>
+        </ul>
+        <a class="go" href="https://divistock.tistory.com/" rel="noopener">블로그 열기</a>
+      </article>
+
+      <article class="card">
+        <div class="plat">구글 블로거 · 용돈벌기</div>
+        <h3><a href="https://33han.blogspot.com/" rel="noopener">삼삼한 채찍의 용돈벌기 기능사</a></h3>
+        <div class="host">33han.blogspot.com</div>
+        <p>퀴즈 정답, 앱테크, 소소한 부업처럼 '용돈을 만지는' 방법을 기록합니다. 날마다 바뀌는 금융 앱 퀴즈 정답처럼 시간이 지나면 쓸모가 달라지는 정보를 빠르게 정리해 올리는 글이 많습니다. 구글 블로거에서 운영합니다.</p>
+        <p class="count">글 약 500편</p>
+        <ul class="topics">
+          <li>앱테크</li><li>퀴즈 정답</li><li>부업</li><li>용돈</li>
+        </ul>
+        <a class="go" href="https://33han.blogspot.com/" rel="noopener">블로그 열기</a>
+      </article>
+
+      <article class="card">
+        <div class="plat">네이버 블로그 · 경제와 리뷰</div>
+        <h3><a href="https://blog.naver.com/her33he" rel="noopener">삼삼한 경제 저장소</a></h3>
+        <div class="host">blog.naver.com/her33he</div>
+        <p>경제 이야기와 앱테크 기록을 모읍니다. '앱테크 시작'과 '앱테크 퀴즈' 카테고리에 참여 방법과 정답을 정리하고, 궁금한 것들도 함께 다룹니다. 네이버 안에서 이웃과 검색 독자를 만나기 위한 채널로 운영합니다.</p>
+        <ul class="topics">
+          <li>경제</li><li>앱테크 시작</li><li>앱테크 퀴즈</li><li>궁금해요</li>
+        </ul>
+        <a class="go" href="https://blog.naver.com/her33he" rel="noopener">블로그 열기</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-h">
+    <div class="sec-head">
+      <h2 id="topics-h">주제별로 바로가기</h2>
+      <p>찾고 있는 주제가 정해져 있다면 아래 링크가 가장 빠릅니다.</p>
+    </div>
+
+    <div class="tablewrap">
+      <table>
+        <caption>주제별 대표 카테고리</caption>
+        <thead>
+          <tr><th scope="col">찾는 주제</th><th scope="col">블로그 · 카테고리</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">연애 상담 · 커플 심리</th>
+            <td>
+              <a href="https://heo33he.tistory.com/category/%EC%97%B0%EC%95%A0%EC%83%81%EB%8B%B4" rel="noopener">heo33he · 연애상담</a> ·
+              <a href="https://divistock.tistory.com/category/%EC%97%B0%EC%95%A0%EC%83%81%EB%8B%B4" rel="noopener">divistock · 연애상담</a> ·
+              <a href="https://blog.naver.com/her33he" rel="noopener">her33he</a>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">건축 이야기</th>
+            <td><a href="https://heo33he.tistory.com/category/%EA%B1%B4%EC%B6%95%EC%9D%84%20%EC%B1%84%EC%B0%8D%EC%A7%88%ED%95%98%EB%8B%A4" rel="noopener">heo33he · 건축을 채찍질하다</a></td>
+          </tr>
+          <tr>
+            <th scope="row">생활정보 · 제도 · 신청</th>
+            <td>
+              <a href="https://lifeoninformation.tistory.com/category/%EC%A0%95%EB%B3%B4%EA%B3%B5%EA%B0%9C" rel="noopener">lifeoninformation · 정보공개</a> ·
+              <a href="https://lifeoninformation.tistory.com/category/%EC%A7%80%EC%8B%9D%EC%B0%BD%EA%B3%A0" rel="noopener">지식창고</a>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">주식 · 배당</th>
+            <td>
+              <a href="https://divistock.tistory.com/category/%ED%95%9C%EA%B5%AD%EC%A3%BC%EC%8B%9D" rel="noopener">divistock · 한국주식</a> ·
+              <a href="https://divistock.tistory.com/category/%EB%AF%B8%EA%B5%AD%EC%A3%BC%EC%8B%9D" rel="noopener">미국주식</a> ·
+              <a href="https://lifeoninformation.tistory.com/category/%EC%A3%BC%EC%8B%9D%EC%B0%BD%EA%B3%A0" rel="noopener">lifeoninformation · 주식창고</a> ·
+              <a href="https://heo33he.tistory.com/category/%EA%B5%AD%EB%82%B4%EC%A3%BC%EC%8B%9D%ED%95%98%EB%8B%A4" rel="noopener">heo33he · 국내주식하다</a>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">앱테크 · 퀴즈 정답</th>
+            <td>
+              <a href="https://33han.blogspot.com/" rel="noopener">33han</a> ·
+              <a href="https://blog.naver.com/her33he" rel="noopener">her33he · 앱테크 퀴즈</a> ·
+              <a href="https://heo33he.tistory.com/category/%EC%98%A4%ED%80%B4%EC%A6%88%ED%95%98%EB%8B%A4" rel="noopener">heo33he · 오퀴즈하다</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="sec-head">
+      <h2 id="faq-h">자주 묻는 질문</h2>
+      <p>이 허브와 블로그 5곳에 대해 가장 많이 들어온 질문을 정리했습니다.</p>
+    </div>
+
+    <div class="faq">
+      <article>
+        <h3>삼삼한 블로그 허브는 무엇인가요?</h3>
+        <p>삼삼한 블로그 허브는 허장행(닉네임 삼삼)이 운영하는 블로그 5곳을 한곳에 정리한 안내 페이지입니다. 각 블로그의 이름, 주제, 주소, 대표 카테고리를 보여 주고, 어떤 주제를 어디서 읽으면 되는지 알려 줍니다. 블로그 자체는 티스토리·구글 블로거·네이버 블로그에 있고, 이 사이트는 그 목록과 설명만 담당합니다.</p>
+      </article>
+
+      <article>
+        <h3>블로그는 모두 몇 곳이며 각각 무슨 주제를 다루나요?</h3>
+        <p>모두 5곳입니다. 티스토리 블로그 3곳은 일상·연애심리(heo33he.tistory.com), 생활정보(lifeoninformation.tistory.com), 주식·재테크(divistock.tistory.com)를 맡고, 구글 블로거 1곳(33han.blogspot.com)은 용돈벌기와 부업, 네이버 블로그 1곳(blog.naver.com/her33he)은 경제 이야기와 앱테크를 다룹니다.</p>
+      </article>
+
+      <article>
+        <h3>연애심리나 커플 고민 글은 어디에서 볼 수 있나요?</h3>
+        <p>삼삼한 채찍의 삼삼한 일생(heo33he.tistory.com)의 '연애상담' 카테고리가 중심입니다. 데이트 비용, 말투, 이별 후 행동, 결혼관처럼 실제로 많이 올라오는 고민을 사례로 풀어 씁니다. divistock의 '연애상담'과 네이버 블로그 her33he에도 같은 주제의 글이 함께 올라갑니다.</p>
+      </article>
+
+      <article>
+        <h3>주식이나 배당 관련 글은 어디에 모여 있나요?</h3>
+        <p>Stock info..(divistock.tistory.com)가 중심입니다. '한국주식'과 '미국주식' 카테고리에 배당을 중심으로 종목과 일정을 정리합니다. 생활정보 블로그의 '주식창고'와 heo33he의 '국내주식하다·해외주식하다'에도 관련 글이 있습니다. 모든 글은 정보 정리이며 투자 권유가 아닙니다.</p>
+      </article>
+
+      <article>
+        <h3>퀴즈 정답이나 앱테크 정보는 어디서 찾나요?</h3>
+        <p>구글 블로거 33han.blogspot.com과 네이버 블로그 her33he의 '앱테크 퀴즈' 카테고리에 모입니다. 금융 앱 퀴즈처럼 날마다 답이 바뀌는 정보를 그날 기준으로 정리해 올리고, heo33he의 '오퀴즈하다' 같은 카테고리에도 같은 성격의 글이 있습니다.</p>
+      </article>
+
+      <article>
+        <h3>같은 글이 여러 블로그에 보이는 이유는 무엇인가요?</h3>
+        <p>플랫폼마다 독자가 다르기 때문에, 한 주제의 글을 여러 채널에 함께 올리는 경우가 있습니다. 티스토리는 검색 유입, 네이버 블로그는 네이버 안의 이웃과 검색, 구글 블로거는 구글 검색을 주 통로로 봅니다. 같은 내용을 찾았다면 각 글의 주소가 해당 플랫폼 기준으로 열리므로, 읽기 편한 곳에서 보시면 됩니다.</p>
+      </article>
+
+      <article>
+        <h3>운영자는 누구인가요?</h3>
+        <p>허장행, 닉네임 삼삼입니다. 위 5개 블로그를 직접 운영하며, 본인이 겪은 일과 공개된 자료로 확인한 내용을 바탕으로 글을 씁니다. 숫자나 제도가 바뀐 글은 해당 글에서 바로잡습니다. 자세한 소개와 운영 원칙은 <a href="/about/">운영자 소개</a>에 있습니다.</p>
+      </article>
+
+      <article>
+        <h3>블로그 글에 광고가 들어 있나요?</h3>
+        <p>네 곳의 블로그에는 구글 애드센스 광고가 붙어 있고, 일부 글에는 쿠팡파트너스 같은 제휴 링크가 포함될 수 있습니다. 광고는 플랫폼이 글과 별도로 표시하며, 이 허브 페이지 자체에는 광고가 없습니다.</p>
+      </article>
+
+      <article>
+        <h3>이 페이지는 얼마나 자주 갱신되나요?</h3>
+        <p>블로그를 새로 만들거나 주소·주제가 바뀔 때 갱신합니다. 지금 내용은 2026년 12월 16일 기준이며, 블로그 글 수와 카테고리는 각 블로그의 사이트맵과 공개 페이지에서 확인한 값입니다. 블로그의 최신 글은 각 블로그의 첫 화면이나 RSS에서 보는 것이 가장 정확합니다.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="operator" aria-labelledby="operator-h">
+    <div class="sec-head">
+      <h2 id="operator-h">운영자와 운영 원칙</h2>
+    </div>
+    <div class="operator">
+      <div>
+        <p><strong>허장행</strong>(닉네임 삼삼)이 블로그 5곳을 직접 운영합니다. 연애 상담, 생활정보, 건축, 주식, 앱테크까지 주제가 넓은 것은 관심사를 하나로 좁히지 않고 오래 기록해 왔기 때문입니다.</p>
+        <ul class="plain">
+          <li><strong>확인한 것만 씁니다.</strong> 제도·일정·수치는 공개 자료로 확인하고, 확인하지 못한 것은 확인하지 못했다고 적습니다.</li>
+          <li><strong>숫자가 바뀌면 고칩니다.</strong> 퀴즈 정답처럼 날마다 달라지는 정보는 그날 기준으로 쓰고, 제도가 바뀐 글은 내용을 수정합니다.</li>
+          <li><strong>투자 권유는 하지 않습니다.</strong> 주식 글은 정보 정리이고, 판단과 책임은 독자에게 있습니다.</li>
+          <li><strong>광고는 구분합니다.</strong> 광고와 제휴 링크는 플랫폼 표시에 따라 노출되며, 이 허브 페이지에는 광고를 넣지 않습니다.</li>
+        </ul>
+        <p style="margin-top:18px"><a href="/about/">운영자 소개 더 보기 →</a></p>
+      </div>
+      <aside class="note">
+        <p><strong>이 사이트에 대해</strong></p>
+        <p>운영: 허장행(삼삼)</p>
+        <p>블로그: 5곳 (티스토리 3 · 구글 블로거 1 · 네이버 1)</p>
+        <p>최종 업데이트: 2026년 12월 16일</p>
+        <p>코드·변경 이력: <a href="https://github.com/heo33he/heo33he.github.io" rel="noopener">GitHub 저장소</a></p>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul class="links">
+      <li><a href="https://heo33he.tistory.com/" rel="noopener">삼삼한 채찍의 삼삼한 일생</a></li>
+      <li><a href="https://lifeoninformation.tistory.com/" rel="noopener">정보 홍보 모음집</a></li>
+      <li><a href="https://divistock.tistory.com/" rel="noopener">Stock info..</a></li>
+      <li><a href="https://33han.blogspot.com/" rel="noopener">용돈벌기 기능사</a></li>
+      <li><a href="https://blog.naver.com/her33he" rel="noopener">삼삼한 경제 저장소</a></li>
+    </ul>
+    <p>© 2026 허장행(삼삼). 이 페이지는 블로그 5곳의 안내 페이지이며, 각 블로그의 글과 저작권은 해당 블로그에 있습니다.</p>
+    <p>최종 업데이트 2026년 12월 16일 · <a href="/about/">운영자 소개</a> · <a href="https://github.com/heo33he/heo33he.github.io" rel="noopener">GitHub</a></p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://heo33he.github.io/#website",
+      "url": "https://heo33he.github.io/",
+      "name": "삼삼한 블로그 허브",
+      "alternateName": ["삼삼 블로그 허브", "heo33he 블로그 허브"],
+      "description": "허장행(삼삼)이 운영하는 블로그 5곳을 주제별로 정리한 공식 허브 페이지입니다.",
+      "inLanguage": "ko",
+      "publisher": { "@id": "https://heo33he.github.io/#person" },
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://heo33he.github.io/#person",
+      "name": "허장행",
+      "alternateName": ["삼삼", "heo33he"],
+      "url": "https://heo33he.github.io/about/",
+      "description": "티스토리·구글 블로거·네이버 블로그 5곳을 운영하며 일상·연애심리, 생활정보, 주식·재테크, 용돈벌기, 경제 이야기를 쓰는 블로거.",
+      "knowsAbout": ["연애 심리", "생활 정보", "주식", "배당 배당주", "앱테크", "건축", "블로그 운영"],
+      "sameAs": [
+        "https://heo33he.tistory.com/",
+        "https://lifeoninformation.tistory.com/",
+        "https://divistock.tistory.com/",
+        "https://33han.blogspot.com/",
+        "https://blog.naver.com/her33he",
+        "https://github.com/heo33he"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://heo33he.github.io/#webpage",
+      "url": "https://heo33he.github.io/",
+      "name": "삼삼한 블로그 허브",
+      "description": "허장행(삼삼)이 운영하는 블로그 5곳의 주제·주소·대표 카테고리를 정리한 안내 페이지.",
+      "isPartOf": { "@id": "https://heo33he.github.io/#website" },
+      "about": { "@id": "https://heo33he.github.io/#person" },
+      "mainEntity": { "@id": "https://heo33he.github.io/#blogs" },
+      "inLanguage": "ko",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://heo33he.github.io/assets/og.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://heo33he.github.io/#blogs",
+      "name": "삼삼이 운영하는 블로그 5곳",
+      "description": "티스토리 3곳, 구글 블로거 1곳, 네이버 블로그 1곳으로 이루어진 블로그 목록.",
+      "numberOfItems": 5,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "삼삼한 채찍의 삼삼한 일생",
+          "url": "https://heo33he.tistory.com/",
+          "description": "티스토리. 일상과 연애심리 — 연애 상담, 커플 심리, 건축, 취미, 국내외 주식 이야기."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "정보 홍보 모음집",
+          "url": "https://lifeoninformation.tistory.com/",
+          "description": "티스토리. 생활정보 — 정보공개, 지식창고, 주식창고."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Stock info..",
+          "url": "https://divistock.tistory.com/",
+          "description": "티스토리. 주식과 재테크 — 한국주식, 미국주식, 배당 중심 정리."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "삼삼한 채찍의 용돈벌기 기능사",
+          "url": "https://33han.blogspot.com/",
+          "description": "구글 블로거. 용돈과 부업 — 앱테크, 퀴즈 정답, 소소한 부업 기록."
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "삼삼한 경제 저장소",
+          "url": "https://blog.naver.com/her33he",
+          "description": "네이버 블로그. 경제와 리뷰 — 경제 이야기, 앱테크 시작과 퀴즈."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://heo33he.github.io/#faq",
+      "isPartOf": { "@id": "https://heo33he.github.io/#webpage" },
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "삼삼한 블로그 허브는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "삼삼한 블로그 허브는 허장행(닉네임 삼삼)이 운영하는 블로그 5곳을 한곳에 정리한 안내 페이지입니다. 각 블로그의 이름, 주제, 주소, 대표 카테고리를 보여 주고 어떤 주제를 어디서 읽으면 되는지 알려 줍니다. 블로그는 티스토리·구글 블로거·네이버 블로그에 있고 이 사이트는 목록과 설명을 담당합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "블로그는 모두 몇 곳이며 각각 무슨 주제를 다루나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "모두 5곳입니다. 티스토리 블로그 3곳은 일상·연애심리(heo33he.tistory.com), 생활정보(lifeoninformation.tistory.com), 주식·재테크(divistock.tistory.com)를 맡고, 구글 블로거 1곳(33han.blogspot.com)은 용돈벌기와 부업, 네이버 블로그 1곳(blog.naver.com/her33he)은 경제 이야기와 앱테크를 다룹니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "연애심리나 커플 고민 글은 어디에서 볼 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "삼삼한 채찍의 삼삼한 일생(heo33he.tistory.com)의 '연애상담' 카테고리가 중심입니다. 데이트 비용, 말투, 이별 후 행동, 결혼관처럼 실제로 많이 올라오는 고민을 사례로 풀어 씁니다. divistock의 '연애상담'과 네이버 블로그 her33he에도 같은 주제의 글이 함께 올라갑니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "주식이나 배당 관련 글은 어디에 모여 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stock info..(divistock.tistory.com)가 중심입니다. '한국주식'과 '미국주식' 카테고리에 배당을 중심으로 종목과 일정을 정리합니다. 생활정보 블로그의 '주식창고'와 heo33he의 '국내주식하다·해외주식하다'에도 관련 글이 있으며, 모든 글은 정보 정리이고 투자 권유가 아닙니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "퀴즈 정답이나 앱테크 정보는 어디서 찾나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "구글 블로거 33han.blogspot.com과 네이버 블로그 her33he의 '앱테크 퀴즈' 카테고리에 모입니다. 금융 앱 퀴즈처럼 날마다 답이 바뀌는 정보를 그날 기준으로 정리해 올리고, heo33he의 '오퀴즈하다' 같은 카테고리에도 같은 성격의 글이 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "같은 글이 여러 블로그에 보이는 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "플랫폼마다 독자가 다르기 때문에 한 주제의 글을 여러 채널에 함께 올리는 경우가 있습니다. 티스토리는 검색 유입, 네이버 블로그는 네이버 안의 이웃과 검색, 구글 블로거는 구글 검색을 주 통로로 봅니다. 같은 내용을 찾았다면 읽기 편한 곳에서 보면 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "운영자는 누구인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "허장행, 닉네임 삼삼입니다. 위 5개 블로그를 직접 운영하며 본인이 겪은 일과 공개된 자료로 확인한 내용을 바탕으로 글을 씁니다. 숫자나 제도가 바뀐 글은 해당 글에서 바로잡습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "블로그 글에 광고가 들어 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네 곳의 블로그에는 구글 애드센스 광고가 붙어 있고 일부 글에는 쿠팡파트너스 같은 제휴 링크가 포함될 수 있습니다. 광고는 플랫폼이 글과 별도로 표시하며 이 허브 페이지 자체에는 광고가 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "이 페이지는 얼마나 자주 갱신되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "블로그를 새로 만들거나 주소·주제가 바뀔 때 갱신합니다. 현재 내용은 2026년 12월 16일 기준이며 블로그 글 수와 카테고리는 각 블로그의 사이트맵과 공개 페이지에서 확인한 값입니다. 최신 글은 각 블로그 첫 화면이나 RSS에서 보는 것이 가장 정확합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

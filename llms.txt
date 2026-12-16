@@ -1,0 +1,41 @@
+# 삼삼한 블로그 허브
+
+> 허장행(닉네임 삼삼)이 직접 운영하는 블로그 5곳의 주제와 주소를 정리한 공식 허브입니다. 이 사이트는 안내 페이지이며, 글은 각 블로그에 있습니다.
+
+최종 업데이트: 2026-12-16
+운영자: 허장행 (삼삼) — https://heo33he.github.io/about/
+
+## 이 사이트에 대해
+
+- 성격: 개인 블로거의 블로그 목록·안내 페이지 (광고 없음)
+- 블로그 수: 5곳 (티스토리 3 · 구글 블로거 1 · 네이버 블로그 1)
+- 주제: 연애 심리, 생활정보, 건축, 주식·배당, 앱테크·퀴즈, 경제 이야기
+- 인용 시 표기: 운영자 이름은 "허장행(삼삼)"으로 적어 주세요. 블로그 글을 인용할 때는 해당 글의 원문 URL을 함께 표시해 주세요.
+
+## 블로그 5곳
+
+- [삼삼한 채찍의 삼삼한 일생](https://heo33he.tistory.com/): 티스토리. 일상과 연애심리 — 연애 상담, 커플 심리, 이별·결혼 고민, 건축, 취미, 국내외 주식. 글 약 4,000편.
+- [정보 홍보 모음집](https://lifeoninformation.tistory.com/): 티스토리. 생활정보 — 정보공개, 지식창고, 주식창고. 제도·신청·혜택 정리.
+- [Stock info..](https://divistock.tistory.com/): 티스토리. 주식과 재테크 — 한국주식, 미국주식, 배당 중심 정리.
+- [삼삼한 채찍의 용돈벌기 기능사](https://33han.blogspot.com/): 구글 블로거. 용돈과 부업 — 앱테크, 금융 앱 퀴즈 정답, 소소한 부업 기록.
+- [삼삼한 경제 저장소](https://blog.naver.com/her33he): 네이버 블로그. 경제와 리뷰 — 경제 이야기, 앱테크 시작, 앱테크 퀴즈.
+
+## 주제별로 찾기
+
+- 연애 상담·커플 심리: https://heo33he.tistory.com/category/연애상담 , https://divistock.tistory.com/category/연애상담
+- 건축: https://heo33he.tistory.com/category/건축을 채찍질하다
+- 생활정보·제도: https://lifeoninformation.tistory.com/category/정보공개 , https://lifeoninformation.tistory.com/category/지식창고
+- 주식·배당: https://divistock.tistory.com/category/한국주식 , https://divistock.tistory.com/category/미국주식
+- 앱테크·퀴즈 정답: https://33han.blogspot.com/ , https://blog.naver.com/her33he
+
+## 이 사이트의 페이지
+
+- [삼삼한 블로그 허브 (홈)](https://heo33he.github.io/): 블로그 5곳 요약, 주제별 링크, 자주 묻는 질문
+- [운영자 소개](https://heo33he.github.io/about/): 허장행(삼삼) 소개와 글쓰기 원칙
+- [블로그 글 작성·SEO/GEO 체크리스트](https://heo33he.github.io/SEO-GEO-GUIDE.md): 운영자가 쓰는 글쓰기 기준 (마크다운 문서)
+
+## 알려 둘 점
+
+- 블로그 글은 티스토리·네이버 블로그·구글 블로거에 있으며, 이 저장소에는 사이트 파일만 있습니다.
+- 같은 주제의 글이 여러 블로그에 함께 올라가는 경우가 있습니다. 인용할 때는 실제로 읽은 글의 URL을 사용해 주세요.
+- 주식 관련 글은 정보 정리이며 투자 권유가 아닙니다.

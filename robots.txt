@@ -1,0 +1,52 @@
+# robots.txt — heo33he.github.io (삼삼한 블로그 허브)
+# 운영: 허장행(삼삼) · 최종 변경 2026-12-16
+# 이 사이트는 블로그 5곳의 안내 페이지이며, 검색엔진과 AI 검색 크롤러를 모두 허용합니다.
+
+# ── 검색엔진 (일반 검색 노출) ─────────────────────────────
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Googlebot-News
+User-agent: bingbot
+User-agent: BingPreview
+User-agent: Yeti
+User-agent: Daum
+User-agent: Applebot
+User-agent: DuckDuckBot
+User-agent: YandexBot
+User-agent: kakaotalk-scrap
+Allow: /
+
+# ── AI 검색 인용 크롤러 (AI 어시스턴트 답변에 출처로 쓰이는 크롤러) ──
+# OAI-SearchBot   : ChatGPT 검색 결과 인용 (GPTBot과 다른 크롤러)
+# Claude-SearchBot: Claude 검색 기능 인용 (ClaudeBot과 다른 크롤러)
+# PerplexityBot   : Perplexity 검색 인덱스
+# ChatGPT-User / Claude-User / Perplexity-User : 사용자가 요청할 때 페이지를 읽는 크롤러
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# ── AI 학습·그라운딩 크롤러 (인용이 아니라 모델 학습·그라운딩 용도 — 허용) ──
+# Google-Extended : Gemini/Vertex 학습·그라운딩 (Google 검색 노출과는 무관)
+# Applebot-Extended: Apple Intelligence 학습 옵트아웃 신호
+# GPTBot / ClaudeBot / CCBot : 각 사의 학습용 크롤러
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Google-CloudVertexBot
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: cohere-ai
+User-agent: meta-externalagent
+Allow: /
+
+# ── 그 밖의 모든 크롤러 ──────────────────────────────────
+User-agent: *
+Allow: /
+
+# ── 사이트맵 ────────────────────────────────────────────
+Sitemap: https://heo33he.github.io/sitemap.xml
