@@ -15,8 +15,15 @@ GitHub Pages로 서비스되며, 주소는 https://heo33he.github.io/ 입니다.
 
 ## 파일 구성
 
-- `index.html` — 허브 홈 (요약, 블로그 5곳, 주제별 링크, FAQ, JSON-LD)
+- `index.html` — 허브 홈 (요약, 블로그 5곳, 블로그 글 목록, FAQ, JSON-LD)
+- `posts/index.html` — 블로그 글 목록
+- `posts/2026-12-16-when-im-sick.html` — 연애 심리 글 1 (BlogPosting·FAQ JSON-LD)
+- `posts/2026-12-16-mirroring.html` — 연애 심리 글 2 (BlogPosting·FAQ JSON-LD)
+- `about.html` — 사이트 소개 (AdSense 필수 페이지)
+- `contact.html` — 문의 (heo33he@gmail.com)
+- `privacy.html` — 개인정보처리방침 (쿠키·제3자 광고 고지)
 - `about/index.html` — 운영자 소개 (E-E-A-T, ProfilePage)
+- `style.css` — 블로그 글·소개·문의·방침 공용 스타일 (모바일 반응형)
 - `robots.txt` — 검색엔진·AI 크롤러 허용, 사이트맵 위치
 - `sitemap.xml` — 페이지 목록
 - `llms.txt` — AI 어시스턴트용 사이트 요약

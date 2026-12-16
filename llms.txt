@@ -30,8 +30,14 @@
 
 ## 이 사이트의 페이지
 
-- [삼삼한 블로그 허브 (홈)](https://heo33he.github.io/): 블로그 5곳 요약, 주제별 링크, 자주 묻는 질문
+- [삼삼한 블로그 허브 (홈)](https://heo33he.github.io/): 블로그 5곳 요약, 주제별 링크, 블로그 글 목록, 자주 묻는 질문
+- [블로그 글 목록](https://heo33he.github.io/posts/): 운영자가 직접 쓴 글 모음
+- [내가 아프면 굳어버리는 남자친구, 평소와 다른 진짜 이유 6가지](https://heo33he.github.io/posts/2026-12-16-when-im-sick.html): 연애 심리 — 아픈 연인 앞에서 평소와 달라지는 남자의 심리 6가지
+- [내 말투를 따라 하는 남자친구, 알고 보니 소름 돋는 이유](https://heo33he.github.io/posts/2026-12-16-mirroring.html): 연애 심리 — 미러링과 관심, 오래 연애할수록 닮아가는 이유
+- [사이트 소개](https://heo33he.github.io/about.html): 사이트가 다루는 내용, 운영자, 글쓰기 원칙, 광고·연락처 안내
 - [운영자 소개](https://heo33he.github.io/about/): 허장행(삼삼) 소개와 글쓰기 원칙
+- [문의하기](https://heo33he.github.io/contact.html): 문의 이메일 heo33he@gmail.com, 문의 유형별 안내
+- [개인정보처리방침](https://heo33he.github.io/privacy.html): 쿠키·제3자 광고 고지 포함
 - [블로그 글 작성·SEO/GEO 체크리스트](https://heo33he.github.io/SEO-GEO-GUIDE.md): 운영자가 쓰는 글쓰기 기준 (마크다운 문서)
 
 ## 알려 둘 점
