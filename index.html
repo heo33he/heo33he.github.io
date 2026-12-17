@@ -129,6 +129,31 @@ footer .links{display:flex; flex-wrap:wrap; gap:8px 18px; margin:0 0 14px; paddi
 footer a{color:var(--muted)}
 footer p{margin:6px 0}
 @media print{ header.site,footer .links{display:none} body{font-size:12pt} }
+
+/* ── 운영자 전자책 안내 블록 ── */
+.ebook-promo{max-width:980px; margin:44px auto 0; padding:0 20px}
+.ebook-promo-card{display:grid; grid-template-columns:172px 1fr; gap:22px; align-items:center; padding:22px; border-radius:20px; background:radial-gradient(120% 140% at 100% 0%,#3a2f14 0%,#1b2230 45%,#12151c 100%); color:#f5f1e6; text-decoration:none; border:1px solid #2e3646; box-shadow:0 12px 32px rgba(12,16,26,.18); transition:transform .18s ease, box-shadow .18s ease}
+.ebook-promo-card:hover{transform:translateY(-2px); box-shadow:0 18px 40px rgba(12,16,26,.28); text-decoration:none}
+.ebook-promo-thumb{display:block; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; border-radius:14px; border:1px solid #3b4252}
+.ebook-promo-body{display:block; min-width:0}
+.ebook-promo-kicker{display:inline-block; margin-bottom:10px; padding:3px 11px; border:1px solid rgba(255,209,102,.5); border-radius:999px; color:#ffd166; font-size:12.5px; font-weight:700; letter-spacing:.02em; line-height:1.6}
+.ebook-promo-title{display:block; margin-bottom:8px; color:#ffffff; font-size:1.1rem; font-weight:800; line-height:1.45; letter-spacing:-.01em}
+.ebook-promo-desc{display:block; margin-bottom:14px; color:#c9cfdb; font-size:.9rem; line-height:1.65; font-weight:400}
+.ebook-promo-desc b{color:#f5f1e6}
+.ebook-promo-cta{display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px}
+.ebook-promo-price{color:#c9cfdb; font-size:.92rem}
+.ebook-promo-price s{opacity:.6}
+.ebook-promo-price b{color:#ffd166; font-size:1.18rem; margin:0 3px}
+.ebook-promo-btn{display:inline-block; padding:9px 17px; border-radius:999px; background:#ffd166; color:#1b1d22; font-size:.9rem; font-weight:800; line-height:1.5}
+.ebook-promo-card:hover .ebook-promo-btn{background:#ffdd88}
+@media (max-width:620px){
+  .ebook-promo{padding:0 16px; margin-top:34px}
+  .ebook-promo-card{grid-template-columns:1fr; gap:16px; padding:18px}
+  .ebook-promo-thumb{max-width:230px}
+  .ebook-promo-title{font-size:1.02rem}
+}
+@media print{.ebook-promo{display:none}}
+
 </style>
 </head>
 <body>
@@ -437,6 +462,18 @@ footer p{margin:6px 0}
   </section>
 
 </main>
+
+<aside class="ebook-promo" aria-label="운영자 전자책 안내">
+  <a class="ebook-promo-card" href="https://www.latpeed.com/products/JLhko" target="_blank" rel="noopener">
+    <img class="ebook-promo-thumb" src="/assets/ebook-latpeed.jpg" alt="디자이너33 전자책 표지 — 나 AI도 코딩도 몰라!! But, 블로그 글 매일 자동으로 올라가! 돈 벌기방법 실제 사례!" width="640" height="640" loading="lazy">
+    <span class="ebook-promo-body">
+      <span class="ebook-promo-kicker">운영자(디자이너33) 전자책 · 32쪽 PDF</span>
+      <strong class="ebook-promo-title">나 AI도 코딩도 몰라!! But, 블로그 글 매일 자동으로 올라가! 돈 벌기방법 실제 사례!</strong>
+      <span class="ebook-promo-desc">코딩 없이 AI 비서로 블로그 발행·출석체크·검색 등록을 자동화한 <b>실제 화면</b>을 담은 32쪽 PDF입니다. 수익을 보장하지 않습니다.</span>
+      <span class="ebook-promo-cta"><span class="ebook-promo-price"><s>9,900원</s> <b>4,900원</b> 런칭 특가</span> <span class="ebook-promo-btn">전자책 보기 →</span></span>
+    </span>
+  </a>
+</aside>
 
 <footer>
   <div class="wrap">
