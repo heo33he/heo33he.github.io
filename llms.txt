@@ -1,47 +1,52 @@
 # 삼삼한 블로그 허브
 
-> 허장행(닉네임 삼삼)이 직접 운영하는 블로그 5곳의 주제와 주소를 정리한 공식 허브입니다. 이 사이트는 안내 페이지이며, 글은 각 블로그에 있습니다.
+> 허장행(닉네임 삼삼)이 직접 운영하는 9개 채널(블로그 8곳과 이 허브)의 주제와 주소를 정리한 공식 허브입니다. 이 사이트는 안내 페이지이며, 글은 각 채널에 있습니다.
 
-최종 업데이트: 2026-12-18
+최종 업데이트: 2026-12-19
 운영자: 허장행 (삼삼) — https://heo33he.github.io/about/
 
 ## 이 사이트에 대해
 
-- 성격: 개인 블로거의 블로그 목록·안내 페이지 (광고 없음)
-- 블로그 수: 5곳 (티스토리 3 · 구글 블로거 1 · 네이버 블로그 1)
-- 주제: 연애 심리, 생활정보, 건축, 주식·배당, 앱테크·퀴즈, 경제 이야기
+- 성격: 개인 블로거의 채널 목록·안내 페이지 (광고 없음)
+- 채널 수: 9곳 (네이버 블로그 1 · 티스토리 3 · 구글 블로거 3 · Cloudflare Pages 1 · GitHub Pages 허브 1)
+- 주제: 경제·부동산, 부업·용돈·앱테크, 주식·투자, 생활·정책, 재테크·마인드, 생활 정보
 - 인용 시 표기: 운영자 이름은 "허장행(삼삼)"으로 적어 주세요. 블로그 글을 인용할 때는 해당 글의 원문 URL을 함께 표시해 주세요.
 
-## 블로그 5곳
+## 채널 9곳
 
-- [삼삼한 채찍의 삼삼한 일생](https://heo33he.tistory.com/): 티스토리. 일상과 연애심리 — 연애 상담, 커플 심리, 이별·결혼 고민, 건축, 취미, 국내외 주식. 글 약 4,000편.
-- [정보 홍보 모음집](https://lifeoninformation.tistory.com/): 티스토리. 생활정보 — 정보공개, 지식창고, 주식창고. 제도·신청·혜택 정리.
-- [Stock info..](https://divistock.tistory.com/): 티스토리. 주식과 재테크 — 한국주식, 미국주식, 배당 중심 정리.
-- [삼삼한 채찍의 용돈벌기 기능사](https://33han.blogspot.com/): 구글 블로거. 용돈과 부업 — 앱테크, 금융 앱 퀴즈 정답, 소소한 부업 기록.
-- [삼삼한 경제 저장소](https://blog.naver.com/her33he): 네이버 블로그. 경제와 리뷰 — 경제 이야기, 앱테크 시작, 앱테크 퀴즈.
+- [삼삼한 경제 저장소](https://blog.naver.com/her33he): 네이버 블로그. 경제·부동산 — 금리, 집값, 전세, 청약, 세금, 정책과 앱테크 퀴즈. 글 약 2,279편.
+- [삼삼한 채찍의 삼삼한 일생](https://heo33he.tistory.com/): 티스토리. 일상·용돈·주식 — 살다가 궁금하다, 용돈을 만저본다, 국내주식하다, 해외주식하다. 글 약 464편.
+- [정보 홍보 모음집](https://lifeoninformation.tistory.com/): 티스토리. 생활·정책 — 정보공개, 지식창고, 주식창고. 글 약 319편.
+- [Stock info..](https://divistock.tistory.com/): 티스토리. 주식·투자 — 한국주식, 미국주식, 배당 중심 정리. 글 약 325편.
+- [삼삼한 채찍의 용돈벌기 기능사](https://33han.blogspot.com/): 구글 블로거. 용돈·부업 — 앱테크, 금융 앱 퀴즈 정답, 소소한 부업 기록. 글 약 485편.
+- [삼삼한 생활건강 저장소](https://33lifeinfo.blogspot.com/): 구글 블로거. 생활·건강·절약 — 건강 습관, 생활비 절약, 혜택 정보. 글 8편.
+- [삼삼한 마음·재테크 노트](https://33mindmoney.blogspot.com/): 구글 블로거. 재테크·마인드 — 금리·세금·자산관리, 자기계발 인사이트. 글 8편.
+- [33인사이트](https://33insight.pages.dev/): Cloudflare Pages. 경제·부동산·부업·생활 인사이트 — 경제·부동산 이슈, 부업·앱테크 실전 팁, 정책·혜택. 글 10편.
+- [삼삼한 블로그 허브](https://heo33he.github.io/): GitHub Pages. 채널 안내와 글 아카이브. 글 10편.
 
 ## 주제별로 찾기
 
-- 연애 상담·커플 심리: https://heo33he.tistory.com/category/연애상담 , https://divistock.tistory.com/category/연애상담
-- 건축: https://heo33he.tistory.com/category/건축을 채찍질하다
-- 생활정보·제도: https://lifeoninformation.tistory.com/category/정보공개 , https://lifeoninformation.tistory.com/category/지식창고
-- 주식·배당: https://divistock.tistory.com/category/한국주식 , https://divistock.tistory.com/category/미국주식
-- 앱테크·퀴즈 정답: https://33han.blogspot.com/ , https://blog.naver.com/her33he
+- 경제·부동산·정책: https://blog.naver.com/her33he , https://33insight.pages.dev/ , https://lifeoninformation.tistory.com/category/정보공개
+- 부업·앱테크·퀴즈 정답: https://33han.blogspot.com/ , https://blog.naver.com/her33he , https://heo33he.tistory.com/category/오퀴즈하다
+- 주식·투자·배당: https://divistock.tistory.com/category/한국주식 , https://divistock.tistory.com/category/미국주식 , https://heo33he.tistory.com/category/국내주식하다 , https://heo33he.tistory.com/category/해외주식하다 , https://lifeoninformation.tistory.com/category/주식창고
+- 생활·정책·혜택: https://lifeoninformation.tistory.com/category/정보공개 , https://lifeoninformation.tistory.com/category/지식창고 , https://33lifeinfo.blogspot.com/ , https://33insight.pages.dev/
+- 재테크·절약·마인드: https://33mindmoney.blogspot.com/ , https://33lifeinfo.blogspot.com/
+- 일상·용돈: https://heo33he.tistory.com/category/살다가 궁금하다 , https://heo33he.tistory.com/category/용돈을 만저본다
 
 ## 이 사이트의 페이지
 
 - [서울 아파트값 97주 만에 하락 전환! 토허제 6개월 연장과 지금 시장](https://heo33he.github.io/posts/2026-12-18-seoul-apartment-drop-toheo.html): 경제·부동산 — 서울 아파트값 97주 만에 하락 전환, 토지거래허가구역 6개월 연장, 전세·대출·세금 체크포인트
 - [12월 18일 카카오·KB·신한 퀴즈 정답 총정리](https://heo33he.github.io/posts/2026-12-18-apptech-quiz-answers.html): 앱테크 — 12월 18일 카카오페이 후리스·카카오뱅크 육개월·싸이버거·KB Pay 직거래·신한 쏠퀴즈 한신 타이거즈·퀴즈팡팡·출석퀴즈 보장에너지
-- [연애할 때 약속마다 늦는 애인, 나를 만만하게 보는 걸까?](https://heo33he.github.io/posts/2026-12-18-late-date-partner.html): 연애 심리 — 반복되는 지각의 심리 4가지, 배려 있는 행동 비교, 서로의 시간을 존중하는 대화법
 - [AI 에이전트 Muse 무료 토큰 10억 개 초대코드 HFK5QP 등록 방법 정리](https://heo33he.github.io/posts/2026-12-17-muse-invite-code.html): 앱테크 — Muse 초대코드 HFK5QP를 가입 후 48시간 안에 설정에서 등록하는 방법, 막히는 지점, 토큰의 성격
-- [삼삼한 블로그 허브 (홈)](https://heo33he.github.io/): 블로그 5곳 요약, 주제별 링크, 블로그 글 목록, 자주 묻는 질문
-- [블로그 글 목록](https://heo33he.github.io/posts/): 운영자가 직접 쓴 글 모음
 - [2026 에너지바우처 신청, 12월 31일 마감! 최대 70만원 난방비 지원받는 방법](https://heo33he.github.io/posts/2026-12-17-energy-voucher-2026.html): 생활 정보 — 신청 대상·지원 금액·신청 방법·사용 기간 (12월 31일 마감)
 - [12월 17일 카카오·KB·신한 퀴즈 정답 총정리](https://heo33he.github.io/posts/2026-12-17-apptech-quiz-answers.html): 앱테크 — 카카오페이·KB Pay·신한 쏠퀴즈 등 7문제 정답과 참여 경로
-- [혼자 있고 싶다는 연인, 사랑이 식은 게 아닌 3가지 이유](https://heo33he.github.io/posts/2026-12-17-alone-time-relationship.html): 연애 심리 — 개인 시간이 필요한 사람과 멀어지는 사람의 차이, 다시 관계로 돌아오는 신호
-- [사람들 앞에서 드러나는 진짜 사랑, 연인 배려 행동 5가지](https://heo33he.github.io/posts/2026-12-17-love-respect-in-public.html): 연애 심리 — 친구들 앞에서 연인을 배려하는 다섯 가지 행동
-- [내가 아프면 굳어버리는 남자친구, 평소와 다른 진짜 이유 6가지](https://heo33he.github.io/posts/2026-12-16-when-im-sick.html): 연애 심리 — 아픈 연인 앞에서 평소와 달라지는 남자의 심리 6가지
-- [내 말투를 따라 하는 남자친구, 알고 보니 소름 돋는 이유](https://heo33he.github.io/posts/2026-12-16-mirroring.html): 연애 심리 — 미러링과 관심, 오래 연애할수록 닮아가는 이유
+- [연애할 때 약속마다 늦는 애인, 나를 만만하게 보는 걸까?](https://heo33he.github.io/posts/2026-12-18-late-date-partner.html): 연애 심리(아카이브) — 반복되는 지각의 심리 4가지, 배려 있는 행동 비교, 서로의 시간을 존중하는 대화법
+- [혼자 있고 싶다는 연인, 사랑이 식은 게 아닌 3가지 이유](https://heo33he.github.io/posts/2026-12-17-alone-time-relationship.html): 연애 심리(아카이브) — 개인 시간이 필요한 사람과 멀어지는 사람의 차이, 다시 관계로 돌아오는 신호
+- [사람들 앞에서 드러나는 진짜 사랑, 연인 배려 행동 5가지](https://heo33he.github.io/posts/2026-12-17-love-respect-in-public.html): 연애 심리(아카이브) — 친구들 앞에서 연인을 배려하는 다섯 가지 행동
+- [내가 아프면 굳어버리는 남자친구, 평소와 다른 진짜 이유 6가지](https://heo33he.github.io/posts/2026-12-16-when-im-sick.html): 연애 심리(아카이브) — 아픈 연인 앞에서 평소와 달라지는 남자의 심리 6가지
+- [내 말투를 따라 하는 남자친구, 알고 보니 소름 돋는 이유](https://heo33he.github.io/posts/2026-12-16-mirroring.html): 연애 심리(아카이브) — 미러링과 관심, 오래 연애할수록 닮아가는 이유
+- [삼삼한 블로그 허브 (홈)](https://heo33he.github.io/): 9개 채널 요약, 주제별 링크, 블로그 글 목록, 자주 묻는 질문
+- [블로그 글 목록](https://heo33he.github.io/posts/): 운영자가 직접 쓴 글 모음
 - [사이트 소개](https://heo33he.github.io/about.html): 사이트가 다루는 내용, 운영자, 글쓰기 원칙, 광고·연락처 안내
 - [운영자 소개](https://heo33he.github.io/about/): 허장행(삼삼) 소개와 글쓰기 원칙
 - [문의하기](https://heo33he.github.io/contact.html): 문의 이메일 heo33he@gmail.com, 문의 유형별 안내
@@ -50,6 +55,6 @@
 
 ## 알려 둘 점
 
-- 블로그 글은 티스토리·네이버 블로그·구글 블로거에 있으며, 이 저장소에는 사이트 파일만 있습니다.
-- 같은 주제의 글이 여러 블로그에 함께 올라가는 경우가 있습니다. 인용할 때는 실제로 읽은 글의 URL을 사용해 주세요.
-- 주식 관련 글은 정보 정리이며 투자 권유가 아닙니다.
+- 블로그 글은 네이버 블로그·티스토리·구글 블로거·Cloudflare Pages에 있으며, 이 저장소에는 허브 사이트 파일만 있습니다.
+- 같은 주제의 글이 여러 채널에 채널 성격에 맞게 다시 쓰여 올라가는 경우가 있습니다. 인용할 때는 실제로 읽은 글의 URL을 사용해 주세요.
+- 주식·부동산 관련 글은 정보 정리이며 투자 권유가 아닙니다.

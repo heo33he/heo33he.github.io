@@ -1,24 +1,27 @@
 # heo33he.github.io — 삼삼한 블로그 허브
 
-허장행(닉네임 삼삼)이 운영하는 블로그 5곳을 주제별로 정리한 공개 허브입니다.
+허장행(닉네임 삼삼)이 운영하는 9개 채널(블로그 8곳과 이 허브)을 주제별로 정리한 공개 허브입니다.
 GitHub Pages로 서비스되며, 주소는 https://heo33he.github.io/ 입니다.
 
-## 블로그 5곳
+## 채널 9곳 (2026-12-19 기준)
 
-| 블로그 | 주제 | 주소 |
+| 채널 | 주제 | 주소 |
 |---|---|---|
-| 삼삼한 채찍의 삼삼한 일생 | 일상 · 연애심리 | https://heo33he.tistory.com/ |
-| 정보 홍보 모음집 | 정보 · 생활 | https://lifeoninformation.tistory.com/ |
-| Stock info.. | 주식 · 재테크 | https://divistock.tistory.com/ |
+| 삼삼한 경제 저장소 | 경제 · 부동산 | https://blog.naver.com/her33he |
+| 삼삼한 채찍의 삼삼한 일생 | 일상 · 용돈 · 주식 | https://heo33he.tistory.com/ |
+| 정보 홍보 모음집 | 생활 · 정책 | https://lifeoninformation.tistory.com/ |
+| Stock info.. | 주식 · 투자 | https://divistock.tistory.com/ |
 | 삼삼한 채찍의 용돈벌기 기능사 | 용돈 · 부업 | https://33han.blogspot.com/ |
-| 삼삼한 경제 저장소 | 경제 · 리뷰 | https://blog.naver.com/her33he |
+| 삼삼한 생활건강 저장소 | 생활 · 건강 · 절약 | https://33lifeinfo.blogspot.com/ |
+| 삼삼한 마음·재테크 노트 | 재테크 · 마인드 | https://33mindmoney.blogspot.com/ |
+| 33인사이트 | 경제 · 부동산 · 부업 · 생활 인사이트 | https://33insight.pages.dev/ |
+| 삼삼한 블로그 허브 | 허브 · 글 아카이브 | https://heo33he.github.io/ |
 
 ## 파일 구성
 
-- `index.html` — 허브 홈 (요약, 블로그 5곳, 블로그 글 목록, FAQ, JSON-LD)
+- `index.html` — 허브 홈 (요약, 채널 9곳, 주제별 링크, 블로그 글 목록, FAQ, JSON-LD)
 - `posts/index.html` — 블로그 글 목록
-- `posts/2026-12-16-when-im-sick.html` — 연애 심리 글 1 (BlogPosting·FAQ JSON-LD)
-- `posts/2026-12-16-mirroring.html` — 연애 심리 글 2 (BlogPosting·FAQ JSON-LD)
+- `posts/*.html` — 운영자 글 아카이브 (BlogPosting·FAQ JSON-LD)
 - `about.html` — 사이트 소개 (AdSense 필수 페이지)
 - `contact.html` — 문의 (heo33he@gmail.com)
 - `privacy.html` — 개인정보처리방침 (쿠키·제3자 광고 고지)
@@ -33,6 +36,6 @@ GitHub Pages로 서비스되며, 주소는 https://heo33he.github.io/ 입니다.
 
 ## 수정 방법
 
-1. 파일을 고친다 (블로그를 추가하면 `index.html`의 표·카드·`ItemList`, `llms.txt`, `sitemap.xml`을 함께).
+1. 파일을 고친다 (채널을 추가하면 `index.html`의 표·카드·`ItemList`, `llms.txt`, `sitemap.xml`을 함께).
 2. `dateModified` 와 푸터의 "최종 업데이트" 날짜를 바꾼다.
 3. `git commit && git push` — GitHub Pages가 1분 안에 반영한다.
