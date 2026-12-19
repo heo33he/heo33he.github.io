@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>copy helper</title></head>
+<body>
+<p id="s">loading</p>
+<textarea id="t" aria-hidden="true" style="position:absolute;left:-9999px;top:0;width:1px;height:1px"></textarea>
+<script>
+var f=new URLSearchParams(location.search).get('f')||'';
+fetch(f).then(function(r){return r.text();}).then(function(t){document.getElementById('t').value=t;document.getElementById('s').textContent='READY '+t.length;});
+</script>
+</body></html>
