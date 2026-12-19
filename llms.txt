@@ -21,8 +21,8 @@
 - [삼삼한 채찍의 용돈벌기 기능사](https://33han.blogspot.com/): 구글 블로거. 용돈·부업 — 앱테크, 금융 앱 퀴즈 정답, 소소한 부업 기록. 글 약 485편.
 - [삼삼한 생활건강 저장소](https://33lifeinfo.blogspot.com/): 구글 블로거. 생활·건강·절약 — 건강 습관, 생활비 절약, 혜택 정보. 글 8편.
 - [삼삼한 마음·재테크 노트](https://33mindmoney.blogspot.com/): 구글 블로거. 재테크·마인드 — 금리·세금·자산관리, 자기계발 인사이트. 글 8편.
-- [33인사이트](https://33insight.pages.dev/): Cloudflare Pages. 경제·부동산·부업·생활 인사이트 — 경제·부동산 이슈, 부업·앱테크 실전 팁, 정책·혜택. 글 10편.
-- [삼삼한 블로그 허브](https://heo33he.github.io/): GitHub Pages. 채널 안내와 글 아카이브. 글 10편.
+- [33인사이트](https://33insight.pages.dev/): Cloudflare Pages. 경제·부동산·부업·생활 인사이트 — 경제·부동산 이슈, 부업·앱테크 실전 팁, 정책·혜택. 글 11편.
+- [삼삼한 블로그 허브](https://heo33he.github.io/): GitHub Pages. 채널 안내와 글 아카이브. 글 11편.
 
 ## 주제별로 찾기
 
@@ -35,6 +35,7 @@
 
 ## 이 사이트의 페이지
 
+- [연말정산 미리보기 끝났다고 끝 아니다… 12월 31일까지 환급 늘리는 3가지](https://heo33he.github.io/posts/2026-12-19-year-end-tax-deadline.html): 재테크 — 2026년 귀속 연말정산 12월 31일 마감, 연금저축·IRP 900만 원, 신용카드 한도, 기부금 절세 정리
 - [서울 아파트값 97주 만에 하락 전환! 토허제 6개월 연장과 지금 시장](https://heo33he.github.io/posts/2026-12-18-seoul-apartment-drop-toheo.html): 경제·부동산 — 서울 아파트값 97주 만에 하락 전환, 토지거래허가구역 6개월 연장, 전세·대출·세금 체크포인트
 - [12월 18일 카카오·KB·신한 퀴즈 정답 총정리](https://heo33he.github.io/posts/2026-12-18-apptech-quiz-answers.html): 앱테크 — 12월 18일 카카오페이 후리스·카카오뱅크 육개월·싸이버거·KB Pay 직거래·신한 쏠퀴즈 한신 타이거즈·퀴즈팡팡·출석퀴즈 보장에너지
 - [AI 에이전트 Muse 무료 토큰 10억 개 초대코드 HFK5QP 등록 방법 정리](https://heo33he.github.io/posts/2026-12-17-muse-invite-code.html): 앱테크 — Muse 초대코드 HFK5QP를 가입 후 48시간 안에 설정에서 등록하는 방법, 막히는 지점, 토큰의 성격
