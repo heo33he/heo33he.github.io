@@ -1,4 +1,4 @@
-# heo33he.github.io — 삼삼한 블로그 허브
+# heo33he.github.io — 삼삼인사이트
 
 허장행(닉네임 삼삼)이 운영하는 9개 채널(블로그 8곳과 이 허브)을 주제별로 정리한 공개 허브입니다.
 GitHub Pages로 서비스되며, 주소는 https://heo33he.github.io/ 입니다.
@@ -8,14 +8,14 @@ GitHub Pages로 서비스되며, 주소는 https://heo33he.github.io/ 입니다.
 | 채널 | 주제 | 주소 |
 |---|---|---|
 | 삼삼한 경제 저장소 | 경제 · 부동산 | https://blog.naver.com/her33he |
-| 삼삼한 채찍의 삼삼한 일생 | 일상 · 용돈 · 주식 | https://heo33he.tistory.com/ |
-| 정보 홍보 모음집 | 생활 · 정책 | https://lifeoninformation.tistory.com/ |
-| Stock info.. | 주식 · 투자 | https://divistock.tistory.com/ |
-| 삼삼한 채찍의 용돈벌기 기능사 | 용돈 · 부업 | https://33han.blogspot.com/ |
-| 삼삼한 생활건강 저장소 | 생활 · 건강 · 절약 | https://33lifeinfo.blogspot.com/ |
-| 삼삼한 마음·재테크 노트 | 재테크 · 마인드 | https://33mindmoney.blogspot.com/ |
+| 오늘도 한 푼 줍는 삼삼이의 실전일지 | 일상 · 용돈 · 주식 | https://heo33he.tistory.com/ |
+| 모르면 손해, 삼삼한 혜택구조대 | 생활 · 정책 | https://lifeoninformation.tistory.com/ |
+| 잠자는 동안 배당 들어오는 삼삼주식 | 주식 · 투자 | https://divistock.tistory.com/ |
+| 하루 5분, 삼삼한 부업연구소 | 용돈 · 부업 | https://33han.blogspot.com/ |
+| 다 비교해주는 삼삼 살림단 | 생활 · 건강 · 절약 | https://33lifeinfo.blogspot.com/ |
+| 돈이 붙는 생각, 삼삼머니 노트 | 재테크 · 마인드 | https://33mindmoney.blogspot.com/ |
 | 33인사이트 | 경제 · 부동산 · 부업 · 생활 인사이트 | https://33insight.pages.dev/ |
-| 삼삼한 블로그 허브 | 허브 · 글 아카이브 | https://heo33he.github.io/ |
+| 삼삼인사이트 | 허브 · 글 아카이브 | https://heo33he.github.io/ |
 
 ## 파일 구성
 

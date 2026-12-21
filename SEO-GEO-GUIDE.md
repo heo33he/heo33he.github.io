@@ -1,6 +1,6 @@
 # 블로그 글 작성 · SEO/GEO/CTR 체크리스트
 
-> 삼삼한 블로그 허브(heo33he.github.io)를 운영하며 쓰는 기준 문서입니다.
+> 삼삼인사이트(heo33he.github.io)를 운영하며 쓰는 기준 문서입니다.
 > 글을 쓰기 전에 훑고, 발행 전에 체크리스트만 다시 봅니다.
 > 기준 출처: Google Search Central 문서, `claude-seo`의 `seo-geo`·`seo-schema` 기준 (2026년 기준).
 > 최종 정리: 2026-12-16
