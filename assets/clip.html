@@ -1,0 +1,14 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>loading</title></head><body>
+<pre id="s">loading…</pre>
+<script>
+const f = new URLSearchParams(location.search).get('f');
+fetch('/assets/' + f).then(r => r.text()).then(async b => {
+  const bin = atob(b.trim()); const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  const ds = new DecompressionStream('gzip');
+  const buf = await new Response(new Blob([bytes]).stream().pipeThrough(ds)).arrayBuffer();
+  window.__text = new TextDecoder('utf-8').decode(buf);
+  document.getElementById('s').textContent = 'ready ' + window.__text.length;
+  document.title = 'ready ' + window.__text.length;
+});
+</script></body></html>
