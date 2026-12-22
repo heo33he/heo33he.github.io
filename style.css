@@ -183,3 +183,6 @@ footer nav a:hover{text-decoration:underline}
   .ebook-promo-title{font-size:1.02rem}
 }
 @media print{.ebook-promo{display:none}}
+
+/* 2026-12-22 대표이미지(아바타) */
+.brand img.mark,.author-box img.mark{object-fit:cover; background:transparent; padding:0; display:block}
