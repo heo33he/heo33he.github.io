@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>clip</title></head>
+<body><p id="s">loading</p>
+<script>
+(async()=>{try{const f=new URLSearchParams(location.search).get('f');
+const r=await fetch('/assets/'+f,{cache:'no-store'});const t=(await r.text()).trim();
+const b=atob(t);const u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);
+const ds=new DecompressionStream('gzip');const ab=await new Response(new Blob([u]).stream().pipeThrough(ds)).arrayBuffer();
+window.__text=new TextDecoder().decode(ab);document.title='ready '+window.__text.length;document.getElementById('s').textContent='ready '+window.__text.length;}catch(e){document.title='err '+e;}})();
+</script></body></html>
